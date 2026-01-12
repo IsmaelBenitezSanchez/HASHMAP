@@ -13,6 +13,8 @@ public class Musica {
 
         int total = playlist.size();
 
+        System.out.println("El total de las canciones es: " + total);
+
         System.out.println("La primera de la lista es: " + playlist.get(0));
 
         playlist.add(1, "Thriller");
